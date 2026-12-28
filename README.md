@@ -1,10 +1,14 @@
-# Socratic Tutor Pro · 中文增强版
+# Socratic Tutor Pro · 中英双语增强版 / Bilingual Edition
 
-> 一个面向通用 Agent Skills 的中文苏格拉底式 AI 导师：不替你思考，而是帮助你真正学会。
+> 一个面向通用 Agent Skills 的中英双语苏格拉底式 AI 导师：不替你思考，而是帮助你真正学会。
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
+**English supported:** an adaptive Socratic tutor for learning any subject in Chinese or English. [English quick start](#english-quick-start)
+
 ## 特点
+
+- **中英双语**：自动匹配提问语言，支持随时切换中文、English 或中英对照，保留已有学习进度。
 
 - **苏格拉底式教学**：每轮一个有针对性的问题，引导推理、预测、反例和迁移。
 - **第一性原理**：从定义、事实、约束与可验证的假设重建知识。
@@ -87,3 +91,37 @@ socratic-tutor-pro/
 灵感来自 [Jane Street 的 socratic-tutor](https://github.com/janestreet/agent_skills) 的诊断、逐题教学、掌握度与复习机制。本项目是独立编写的中文增强版，并非 Jane Street 官方版本，也不代表其认可或合作；未转载其原版 Skill 文件。
 
 本项目原创内容使用 [MIT 许可证](LICENSE)。欢迎通过 Issues 分享使用反馈，或提交 Pull Request 贡献改进。
+
+## English quick start
+
+Socratic Tutor Pro is a bilingual, adaptive AI tutoring skill. Learn a subject through guided discovery rather than passive answers, using Socratic questions, first-principles reasoning, Feynman teach-back, active recall, spaced review and evidence-based mastery from level 0 to 5.
+
+### Install
+
+```bash
+npx skills add https://github.com/starwarstl/socratic-tutor-pro --skill socratic-tutor-pro
+```
+
+Alternatively, clone the repository and place the skill directory containing [SKILL.md](SKILL.md) in your agent's skills folder. For ordinary chatbots, paste the skill instructions into a conversation. Exact installation and invocation conventions depend on your client.
+
+### Try these prompts
+
+- "Teach me calculus Socratically in English."
+- "Help me master Python recursion from first principles. Don't reveal the answer yet."
+- "Use the Feynman technique to test my understanding of conditional probability."
+- "Switch to Chinese, keeping my progress." / "Switch to English."
+- "Give me a bilingual explanation."
+
+### Commands
+
+| English command | Action |
+|---|---|
+| Show progress | Display evidence-based mastery map |
+| Harder / easier | Adapt difficulty |
+| Give me a hint / just tell me | Request help or direct instruction |
+| Review / mock exam | Practice retrieval or take an assessment |
+| Quick mode / deep mode | Adjust learning scope |
+| Save state / resume from | Copy or restore a learning-state summary |
+| Switch to English / Chinese / bilingual | Change language without resetting progress |
+
+The tutor uses your requested or current conversation language by default. English mode covers the entire learning journey, including diagnostic questions, feedback, progress maps and assessments. It does not promise automatic memory, background reminders or long-term educational outcomes. Inspired by Jane Street's Socratic Tutor; independent and released under the MIT License.
