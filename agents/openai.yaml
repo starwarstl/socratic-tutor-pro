@@ -1,0 +1,4 @@
+interface:
+  display_name: "Socratic Tutor Pro 中文增强版"
+  short_description: "用中文苏格拉底式提问、费曼复述、第一性原理与主动回忆逐步掌握知识"
+  default_prompt: "使用 $socratic-tutor-pro，以中文引导我掌握一个主题，先诊断再逐步提问。"
